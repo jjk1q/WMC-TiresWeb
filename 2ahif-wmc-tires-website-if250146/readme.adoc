@@ -1,0 +1,92 @@
+:nofooter:
+:icons: font
+:sectnums:
+:toc: left
+:data-uri:
+
+= Car Tires Website
+
+This time you are going to create a website which provides information about car tires.
+Some structure (nav bar and main content) are already prepared, you don't have to change (or fully understand) those parts for this exercise.
+
+NOTE: Once again you have been provided with a video showing the website in action -- refer to that to understand how each part should look like
+
+== Navigation
+
+The navigation bar on the left contains three entries which allow the user to jump directly to the relevant section in the main content on the right.
+Above the links the page header ('Car Tires') is displayed.
+Make sure to recreate the design (size, font, colors,...) exactly.
+
+When the user hovers above a link with the mouse cursor it is highlighted:
+
+image::pics/nav.png[Nav Bar]
+
+== Main Content
+
+Main website content on the right, can be scrolled vertically.
+
+You can use the following filler text:
+
+.filler text
+[%collapsible]
+====
+[source,html]
+----
+<p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie leo vel nunc mattis faucibus. In nisi metus, varius nec ornare et, faucibus sed neque. Nulla quis vulputate dolor, hendrerit eleifend eros. In eget hendrerit libero. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam diam metus, lacinia ut convallis lobortis, semper vitae lacus. Nam suscipit pulvinar porttitor. In ac tempus erat.
+    Aenean euismod, leo vitae gravida fringilla, nibh eros pulvinar orci, vel efficitur augue erat sit amet turpis. Donec feugiat, enim sit amet imperdiet aliquet, metus ligula venenatis turpis, in ultrices ex eros hendrerit mauris. Vivamus purus odio, cursus eget accumsan quis, porta eu turpis. Donec pulvinar augue lectus, ut sagittis ante suscipit tempor. Proin at fermentum sapien. Maecenas et convallis dui, quis elementum augue. Sed quis porttitor est.
+    Etiam urna massa, suscipit vitae ligula in, scelerisque fringilla diam. Aenean felis sapien, fermentum id sem at, aliquam rutrum eros. Duis scelerisque aliquet ultrices. Aenean at molestie felis, vel placerat odio. Proin nec magna aliquam, facilisis libero ac, molestie velit. Cras scelerisque non tellus quis porta. Curabitur non dolor a nisl cursus euismod. Quisque gravida leo ac augue consectetur maximus.
+    Nunc rhoncus sapien et metus vulputate, id convallis diam interdum. Praesent aliquam laoreet pulvinar. Ut id lorem at nibh interdum vestibulum a sed sem. Suspendisse auctor turpis malesuada, placerat dolor non, aliquam nunc. Sed non nisi non mi fringilla efficitur. Duis id lacinia leo, interdum gravida nisl. Nunc lorem ipsum, porta eget commodo at, bibendum eget tellus.
+    Aliquam quis nunc pharetra, mattis neque vitae, lacinia tortor. In consequat iaculis orci quis consequat. Curabitur imperdiet luctus metus et sollicitudin. Morbi hendrerit diam id ipsum ornare gravida. Fusce tincidunt eu ex in condimentum. Phasellus scelerisque nunc bibendum rutrum facilisis. Sed quis felis ligula. Aenean interdum non nibh a sollicitudin. Aenean aliquam, justo a lobortis porttitor, nisl nisl pellentesque lorem, ut faucibus elit est eu metus. Proin diam dui, sagittis mattis mollis vitae, cursus id ex. Praesent congue, eros eu rhoncus auctor, sapien augue bibendum magna, sed viverra augue ante vel elit.
+</p>
+----
+====
+
+=== General Infos
+
+Mostly displays some filler text.
+However, there is one area with nested lists which need to be carefully recreated -- and also contains a link:
+
+image::pics/nested_lists.png[Nested Lists]
+
+=== Seasonal Tires
+
+The table containing information about seasonal tires is a very _tricky_ one!
+You are _only_ allowed to use a _single_ CSS class or id and only for the table itself.
+All the other formatting options (except row- and colspan) have to be achieved by using -- more or less complex -- CSS selectors!
+
+image::pics/season_table.png[Season Tires]
+
+Mind: the checkmarks are green while the X is red.
+
+==== Hints
+
+* You can use the following two symbols (copying from this page should be fine)
+** ✔
+** ✖
+* Possibly useful selector methods (look them up!):
+** `:first-child`
+** `:last-child`
+** `:nth-child`
+** `:not`
+** Also remember `>`, `~` and `+`
+* You can constrain rules to apply to children of an element _with a specific class_ like so: `p.my-class span {}`
+* Aligning the texts and list in the 'Notes' column will require some intelligent use of `padding` & `margin`
+
+IMPORTANT: You *must not* use more than one class or id for this task!
+
+=== Products
+
+The main task is to style the table.
+The table itself is already present in the provided starter code (to relief you from typing it all).
+
+* Contrary to the previous table for this task you may use any amount of CSS classes, but it is not really necessary.
+* Use this for the background color of the header: `rgba(2,0,36,0.8)`
+
+image::pics/product_table.png[Products]
+
+== Sample
+
+The following video shows the website in action:
+
+video::pics/sample.mp4[width=760, alt="Sample Run"]

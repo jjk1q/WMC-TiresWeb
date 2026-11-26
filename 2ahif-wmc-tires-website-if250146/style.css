@@ -1,0 +1,114 @@
+html, body {
+    height: 99%;
+    width: 99%;
+}
+body {
+    font-family: Consolas, monospace;
+}
+h1 {
+    font-family: Helvetica, serif;
+}
+
+a{
+    text-decoration: none;
+}
+#nav > h1 {
+    font-size: 2rem;
+    color: whitesmoke;
+    padding-left: 2rem;
+}
+
+#nav h1 + ul{
+    list-style-type: none;
+}
+#nav a{
+    color: white;
+    text-decoration: none;
+}
+
+#nav a:hover{
+    color: black;
+    background-color: white;
+}
+
+.seasons {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.seasons td,
+.seasons th {
+    border: 1px solid black;
+    text-align: left;
+    vertical-align: top;
+}
+
+
+
+.seasons tr:first-child + tr td {
+    font-weight: bold;
+}
+
+.seasons th{
+    text-align: center;
+    font-size: 16px;
+}
+
+.seasons tr:nth-child(3) td {
+    font-style: italic;
+}
+
+.seasons td,
+.seasons th {
+    padding: 4px;
+}
+
+.seasons {
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.seasons tr:nth-child(4) td:nth-child(3) {
+    text-align: center;
+    color: red;
+}
+
+.seasons tr:nth-child(n+4) td:nth-child(2),
+.seasons tr:nth-child(n+5) td:nth-child(3){
+    text-align: center;
+    color: green;
+}
+
+.seasons ul {
+    list-style-type: square;
+}
+
+.seasons tr:nth-child(n+4) td:last-child{
+    padding-left: 10px;
+}
+
+.products{
+    border-collapse: collapse;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.products th{
+    background-color: darkblue;
+    color: white;
+}
+.products th,
+.products td {
+    padding: 15px 10px;
+}
+
+.products td {
+    border-bottom: 1px solid gray;
+}
+
+.products tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+
+
